@@ -24,7 +24,9 @@ La documentación de clases, métodos y paquetes de MarketCLI esta disponible en
 
 El diagrama completo de MarketCLI:
 
+![Diagrama de clases de MarketCLI](docs/diagrama-de-clases.png)
 
+Archivo editable: [`docs/diagrama-de-clases.drawio`](docs/diagrama-de-clases.drawio) (se abre en [draw.io](https://app.diagrams.net)).
 
 ### Estructura de carpetas
 
@@ -33,7 +35,9 @@ Market-CLI/
 ├── docs/
 │   ├── requisitos-funcionales.md
 │   ├── identificacion-de-clases.md
-│   └── ejemplo-de-uso.md
+│   ├── ejemplo-de-uso.md
+│   ├── diagrama-de-clases.png
+│   └── diagrama-de-clases.drawio
 ├── src/
 │   ├── main/java/org/marketcli/
 │   │   ├── app/                      # Main y cuentas de demostración
