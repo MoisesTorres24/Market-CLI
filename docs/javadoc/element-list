@@ -1,0 +1,15 @@
+org.marketcli.app
+org.marketcli.controlador.acceso
+org.marketcli.controlador.inventario
+org.marketcli.controlador.ventas
+org.marketcli.modelo.acceso
+org.marketcli.modelo.inventario
+org.marketcli.modelo.ventas
+org.marketcli.soporte
+org.marketcli.util.excepcion
+org.marketcli.util.lectura
+org.marketcli.util.validacion
+org.marketcli.vista
+org.marketcli.vista.acceso
+org.marketcli.vista.inventario
+org.marketcli.vista.ventas
