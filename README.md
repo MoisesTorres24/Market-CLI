@@ -13,6 +13,10 @@
 - **Cajero.** Consulta precios y existencias, prepara ventas con productos disponibles y cobra en efectivo. También puede cancelar una captura.
 - **Inventario.** Cada producto empieza con stock cero. Una entrada aumenta las existencias y una venta confirmada las descuenta. El historial conserva el proveedor de la entrada y el precio aplicado en cada venta.
 
+## Video de explicación del proyecto
+
+https://drive.google.com/file/d/1Hvvi5tSUDlWL3XrL4q7s0PIrWT3gRsvC/view?usp=sharing
+
 ## Documentación Javadoc
 
 La documentación de clases, métodos y paquetes de MarketCLI esta disponible en:
@@ -123,7 +127,7 @@ Ya programando, la consultamos sobre todo como referencia rápida para dudas de 
 
 También nos sirvió para darle una revisada de redacción y formato a la documentación (README.md, requisitos, Javadoc y ejemplo de uso). Al final, toda la lógica, el código y las pruebas las implementamos y verificamos nosotros directamente corriendo el programa y mvn test.
 
-## Equipo y licencia
+## Licencia
 
 Proyecto académico de Diseño y Programación Orientada a Objetos.
 
