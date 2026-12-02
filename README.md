@@ -113,6 +113,16 @@ Seis pruebas existentes de **JUnit 5**, ejecutadas localmente. Para ejecutar la 
 | CP-09 | Confirmar una venta en efectivo · `ControladorVentasTest.confirmaDosPartidasConUnSoloDescuento` | Se venden 2 aceites a $30 y 1 sal a $20. Hay 5 aceites y 1 sal. Se reciben $100. | Se registra una venta de $80, se devuelven $20 y quedan 3 unidades de aceite y 0 de sal. | Se registró una venta con el cambio y los saldos esperados. | Pass |
 | CP-10 | Conservar el precio histórico · `DialogoVentaTest.muestraPrecioHistoricoEnDetalle` | Venta de 0.250 kg de frijol a $20.04/kg con $10. Después se cambia el nombre y el precio a $30/kg. | El historial conserva Frijol, $20.04/kg, total de $5.01 y cambio de $4.99. | El detalle mostró el nombre y el precio originales, el total de $5.01 y el cambio de $4.99. | Pass |
 
+## Uso de IA en el proyecto
+
+Durante el desarrollo de MarketCLI usamos herramientas de Inteligencia Artificial como apoyo para resolver dudas puntuales y revisar ideas, sin que hiciera el proyecto por nosotros.
+
+En la parte de diseño, nos ayudó a confirmar cómo organizar los paquetes (app, vista, controlador, modelo y util) y a pulir algunos detalles de POO, como separar ProductoUnidad y ProductoGranel a partir de Producto, o usar interfaces como Menu e InventarioParaVenta para no acoplar tanto las clases.
+
+Ya programando, la consultamos sobre todo como referencia rápida para dudas de Java —por ejemplo, el redondeo con BigDecimal, el manejo del Scanner en consola o casos raros al validar stock— y para asegurarnos de no olvidar escenarios importantes en las pruebas con JUnit 5.
+
+También nos sirvió para darle una revisada de redacción y formato a la documentación (README.md, requisitos, Javadoc y ejemplo de uso). Al final, toda la lógica, el código y las pruebas las implementamos y verificamos nosotros directamente corriendo el programa y mvn test.
+
 ## Equipo y licencia
 
 Proyecto académico de Diseño y Programación Orientada a Objetos.
